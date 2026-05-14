@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([["220"],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/OlderburskihFamily-docs-2026s/blog","blogTitle":"Blog","authorsListPath":"/OlderburskihFamily-docs-2026s/blog/authors"}')}}]);
